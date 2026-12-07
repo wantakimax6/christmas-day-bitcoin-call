@@ -70,6 +70,9 @@ function checkHasCall(text: string): void {
   if (!text.includes("$50,500")) {
     throw new Error("entry must contain the headline price call");
   }
+  if (!text.includes("$43,000-$56,000")) {
+    throw new Error("entry must contain the price range");
+  }
   if (!text.includes("55% confidence")) {
     throw new Error("entry must state its confidence");
   }
